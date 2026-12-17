@@ -1,13 +1,18 @@
 {
   "name": "losant-mqtt",
-  "version": "5.0.0",
+  "version": "6.0.0",
   "description": "An MQTT client for Losant",
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/Losant/losant-mqtt-js"
   },
-  "main": "index.js",
-  "author": "Losant <hello@losant.com>",
+  "exports": {
+    ".": "index.js",
+    "lib/*": "lib/*.js"
+  },
+  "author": "@Losant",
   "license": "MIT",
   "scripts": {
     "lint": "esw . --ext .js",
@@ -18,21 +23,20 @@
     "test:watch": "mocha --watch test/unit 2>&1",
     "reinstall": "rm -rf node_modules && npm install",
     "integration": "mocha test/integration 2>&1",
-    "prepare": "husky install",
     "lint-staged": "lint-staged"
   },
   "engines": {
-    "node": ">= 12.0"
+    "node": ">= 22"
   },
   "dependencies": {
-    "debug": "^4.3.2",
-    "mqtt": "^4.2.8"
+    "debug": "^4.4.3",
+    "mqtt": "^5.18.0"
   },
   "devDependencies": {
-    "@losant/eslint-config-losant": "^1.4.0",
-    "husky": "^6.0.0",
-    "lint-staged": "^10.4.2",
-    "mocha": "^9.0.3",
+    "@losant/eslint-config-losant": "^3.0.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
+    "mocha": "^12.0.3",
     "should": "^13.2.3"
   },
   "bugs": {
@@ -59,6 +63,9 @@
     "*.js": "esw"
   },
   "eslintConfig": {
-    "extends": "@losant/eslint-config-losant/env/node"
+    "extends": "@losant/eslint-config-losant/env/node",
+    "parserOptions": {
+      "sourceType": "module"
+    }
   }
 }

@@ -1,5 +1,5 @@
-const should = require('should');
-const Device = require('../../lib/device');
+import should from 'should';
+import Device from '../../lib/device.js';
 
 /* eslint no-new: "off", no-unused-expressions: "off"*/
 

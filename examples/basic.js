@@ -1,14 +1,11 @@
 /**
  * Basic example of connecting to the Losant platform.
  *
- * Copyright (c) 2023 Losant IoT, Inc. All rights reserved.
- * https://www.losant.com
- *
  */
 
 /* eslint no-console: "off" */
 
-const Device = require('losant-mqtt').Device; // eslint-disable-line import/no-unresolved
+import { Device } from 'losant-mqtt'; // eslint-disable-line import/no-unresolved
 
 // Construct a device instance.
 const device = new Device({

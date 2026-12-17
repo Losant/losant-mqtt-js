@@ -12,7 +12,7 @@ const peripheralDeviceId = process.env.PERIPHERAL_DEVICE_ID || '577bd49b7b3f8301
 const accessKey = process.env.ACCESS_KEY || '59fcf8b7-0186-4385-9a74-c8292ed25470';
 const accessSecret = process.env.ACCESS_SECRET;
 
-const Gateway = require('../../lib/gateway');
+import Gateway from '../../lib/gateway.js';
 let gateway = null;
 
 describe('Peripheral', function() {
