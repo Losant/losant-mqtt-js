@@ -15,9 +15,9 @@
   "author": "@Losant",
   "license": "MIT",
   "scripts": {
-    "lint": "esw . --ext .js",
-    "lint:fix": "yarn lint --fix",
-    "lint:watch": "yarn lint --watch",
+    "lint": "eslint .",
+    "lint:fix": "pnpm lint --fix",
+    "lint:watch": "pnpm lint --watch",
     "lint:changed": "lint-staged",
     "test": "mocha test/unit 2>&1",
     "test:watch": "mocha --watch test/unit 2>&1",
@@ -26,7 +26,7 @@
     "lint-staged": "lint-staged"
   },
   "engines": {
-    "node": ">= 22"
+    "node": ">=22"
   },
   "dependencies": {
     "debug": "^4.4.3",
@@ -60,12 +60,6 @@
     "check-leaks": true
   },
   "lint-staged": {
-    "*.js": "esw"
-  },
-  "eslintConfig": {
-    "extends": "@losant/eslint-config-losant/env/node",
-    "parserOptions": {
-      "sourceType": "module"
-    }
+    "*.js": "eslint"
   }
 }

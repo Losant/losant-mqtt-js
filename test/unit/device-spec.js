@@ -16,7 +16,7 @@ describe('Device', function() {
       let exception = false;
       try {
         new Device();
-      } catch (e) {
+      } catch {
         exception = true;
       }
       exception.should.be.equal(true);
