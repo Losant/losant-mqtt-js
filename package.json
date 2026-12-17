@@ -11,6 +11,10 @@
   "exports": {
     ".": "./index.js"
   },
+  "files": [
+    "lib",
+    "index.js"
+  ],
   "author": "@Losant",
   "license": "MIT",
   "scripts": {
