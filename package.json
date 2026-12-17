@@ -9,7 +9,7 @@
     "url": "https://github.com/Losant/losant-mqtt-js"
   },
   "exports": {
-    ".": "index.js"
+    ".": "./index.js"
   },
   "author": "@Losant",
   "license": "MIT",
