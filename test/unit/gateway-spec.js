@@ -1,4 +1,3 @@
-import 'should';
 import Gateway from '../../lib/gateway.js';
 
 describe('Device', function() {
