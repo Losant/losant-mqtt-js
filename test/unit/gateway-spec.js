@@ -1,5 +1,4 @@
-require('should');
-const Gateway = require('../../lib/gateway');
+import Gateway from '../../lib/gateway.js';
 
 describe('Device', function() {
 

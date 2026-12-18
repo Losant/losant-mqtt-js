@@ -1,5 +1,5 @@
-const should = require('should');
-const Device = require('../../lib/device');
+import should from 'should';
+import Device from '../../lib/device.js';
 
 /* eslint no-new: "off", no-unused-expressions: "off"*/
 
@@ -16,7 +16,7 @@ describe('Device', function() {
       let exception = false;
       try {
         new Device();
-      } catch (e) {
+      } catch {
         exception = true;
       }
       exception.should.be.equal(true);
